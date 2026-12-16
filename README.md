@@ -23,7 +23,7 @@ Three CSV files from https://www.earthdata.nasa.gov/data/catalog/ornl-cloud-abov
 
 ```bash
 pip install numpy pandas matplotlib statsmodels jupyter
-jupyter notebook wildfires_eda_cleaned.ipynb
+jupyter notebook wildfire_intensity.ipynb
 ```
 
 ## Author
